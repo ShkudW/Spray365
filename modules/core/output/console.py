@@ -32,9 +32,10 @@ def print_banner(version: str):
         "%s███████║%s██║     %s██║  ██║%s██║  ██║%s   ██║   %s██████╔╝%s ██████╔╝%s███████║" % colors_tuple,
         "%s╚══════╝%s╚═╝     %s╚═╝  ╚═╝%s╚═╝  ╚═╝%s   ╚═╝   %s╚═════╝ %s ╚═════╝ %s╚══════╝" % colors_tuple,
         "%30sBy MarkoH17 (https://github.com/MarkoH17)" % colors[3],
+        "%30sTor Edition By ShkudW (https://github.com/ShkudW)%s" % (colors[3], Fore.RESET),
         "%s%sVersion: %s\n%s" % (" " * (57 - len(version)), colors[3], version, Fore.RESET),
-        "%30sTor Edition By ShkudW (https://github.com/ShkudW)" % colors[3],
     ]
+       
     
     for line in lines:
         click.echo(line)
